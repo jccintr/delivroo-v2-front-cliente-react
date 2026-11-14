@@ -58,18 +58,19 @@ export default function ProductSheet({ product, initial, canOrder, onClose, onCo
       onClose={onClose}
       label={product.name}
       footer={(
-        <div className="space-y-2">
+        <div className="@container space-y-2">
           {error && <p role="alert" className="flex items-center gap-2 rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700"><Icon name="alert" className="size-4 shrink-0" />{error.message}</p>}
-          <div className="flex items-center gap-3">
-            <QuantityStepper value={quantity} min={1} max={99} onChange={setQuantity} label={product.name} />
+          {/* < 290px: empilha (stepper em cima, botão largura total); < 340px: versão compacta */}
+          <div className="flex items-center gap-3 @max-[340px]:gap-2 @max-[290px]:flex-col @max-[290px]:items-stretch">
+            <QuantityStepper value={quantity} min={1} max={99} onChange={setQuantity} label={product.name} dense className="@max-[290px]:self-center" />
             <button
               type="button"
               onClick={confirm}
               disabled={!canOrder}
-              className="flex h-12 min-w-0 flex-1 items-center justify-between gap-2 rounded-full bg-brand px-5 font-bold text-on-brand transition enabled:active:scale-[.98] enabled:hover:brightness-95 disabled:bg-stone-300 disabled:text-stone-600"
+              className="flex h-12 min-w-0 flex-1 items-center justify-between gap-2 rounded-full bg-brand px-5 font-bold @max-[340px]:px-4 @max-[340px]:text-[15px] @max-[290px]:flex-none text-on-brand transition enabled:active:scale-[.98] enabled:hover:brightness-95 disabled:bg-stone-300 disabled:text-stone-600"
             >
-              <span className="truncate">{canOrder ? (editing ? 'Salvar' : 'Adicionar') : 'Loja fechada'}</span>
-              {canOrder && <span className="tabular-nums">{formatBRL(priced.lineTotalCents)}</span>}
+              <span className="whitespace-nowrap">{canOrder ? (editing ? 'Salvar' : 'Adicionar') : 'Loja fechada'}</span>
+              {canOrder && <span className="whitespace-nowrap tabular-nums">{formatBRL(priced.lineTotalCents)}</span>}
             </button>
           </div>
         </div>
