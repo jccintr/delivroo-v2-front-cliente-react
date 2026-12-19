@@ -7,7 +7,7 @@ import Toast from '../components/Toast.jsx';
 import Icon from '../components/Icon.jsx';
 import { StoreNotFound, StoreUnavailable } from './NotFoundPage.jsx';
 
-const DEFAULT_TITLE = 'Delivroo — Cardápio digital';
+const DEFAULT_TITLE = 'Delicardápio — Cardápio digital';
 
 function Skeleton() {
   return (

@@ -1,6 +1,6 @@
-# Delivroo — Cliente Web (cardápio digital)
+# Delicardápio — Cliente Web (cardápio digital)
 
-Front do cliente do **Delivroo 2**: cada loja tem o seu link pelo slug (`https://seu-dominio/brothersburger`).
+Front do cliente do **Delicardápio** (antigo Delivroo 2): cada loja tem o seu link pelo slug (`https://seu-dominio/brothersburger`).
 Vite + React 19 + Tailwind v4 (JavaScript) + React Router. Consome a [delivroo-api-v2](https://github.com/jccintr/delivroo-api-v2).
 
 ## Rodar

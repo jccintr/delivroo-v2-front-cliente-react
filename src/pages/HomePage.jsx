@@ -10,7 +10,7 @@ export default function HomePage() {
   return (
     <div className="mx-auto min-h-dvh max-w-lg px-6 py-14">
       <div className="text-center">
-        <h1 className="flex justify-center"><Logo markClassName="size-14" textClassName="text-4xl" className="gap-3" /></h1>
+        <h1 className="flex justify-center"><Logo markClassName="h-14" textClassName="text-4xl" className="gap-3" /></h1>
         <p className="mt-4 text-muted">Cardápio digital: peça direto da sua loja favorita, sem complicação.</p>
       </div>
       <div className="mt-8">
